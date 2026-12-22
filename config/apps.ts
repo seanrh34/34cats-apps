@@ -31,6 +31,16 @@ export const apps: App[] = [
     image: "/images/pawdf-screenshot.png",
     tint: "sage",
   },
+  {
+    name: "Tuxedo",
+    href: "https://tuxedo.34cats.com",
+    description:
+      "A daily to-do list with a board for every date. Arrange draggable notes, check off tasks, and bring unfinished work forward from your last active day. Start in your browser, or sign in to save boards across devices.",
+    status: "Live",
+    stack: ["Next.js", "Supabase", "Tailwind", "dnd-kit"],
+    image: "/images/tuxedo-screenshot.png",
+    tint: "sky",
+  },
   // Add more apps here
 ];
 
