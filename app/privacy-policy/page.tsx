@@ -3,218 +3,216 @@ import { LegalDocument } from "@/components/shared/legal-document";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | 34cats",
-  description: "Privacy Policy for 34cats applications",
+  description: "What personal data the 34cats apps collect, why, and who it is shared with.",
 };
 
+const Email = () => <a href="mailto:34cats.dev@gmail.com">34cats.dev@gmail.com</a>;
+
+// The one privacy policy for every 34cats app; each app links here. Update the
+// "What each app handles" list before an app starts collecting or sharing more.
 export default function PrivacyPolicyPage() {
   return (
     <LegalDocument title="Privacy Policy">
-        <div className="space-y-12 leading-relaxed text-copy-muted">
-          <section>
-            <p className="mb-6 text-sm text-copy-muted">
-              <strong>Last Updated:</strong> January 3, 2026
-            </p>
-            <p className="mb-4">
-              This Privacy Policy describes how 34cats (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, 
-              uses, and protects your personal information when you use our applications and services 
-              available at 34cats-apps.pages.dev (the &quot;Service&quot;).
-            </p>
-          </section>
+      <div>
+        <section>
+          <p>
+            <strong>Last updated:</strong> 24 December 2026
+          </p>
+          <p>
+            This policy covers every 34cats app: apps.34cats.com, 34cats credits, Resumeow,
+            Flashcats, Tuxedo, Stray and pawdf. It explains what personal data they collect, why,
+            and who it is shared with.
+          </p>
+          <p>
+            34cats is operated by Sean Hardjanto, an individual based in Singapore (&quot;we&quot;,
+            &quot;us&quot;), who is responsible for this data and is the data protection contact
+            (Data Protection Officer). For any privacy question, request or complaint, email{" "}
+            <Email />.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">1. Information We Collect</h2>
-            
-            <h3 className="mb-3 font-display text-xl text-copy">1.1 Information You Provide</h3>
-            <p className="mb-4">
-              When you use our Service, particularly our resume builder application (Resumeow), 
-              you may provide the following information:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Personal information (name, email address, phone number, location)</li>
-              <li>Educational background and qualifications</li>
-              <li>Work experience and employment history</li>
-              <li>Skills and competencies</li>
-              <li>Project details and accomplishments</li>
-              <li>Co-curricular activities and achievements</li>
-            </ul>
+        <section>
+          <h2>1. One account across the apps</h2>
+          <p>
+            The apps that have a sign-in share one 34cats account and one credit balance. When you
+            sign in to one of them with Google, the same account is used in the others.
+          </p>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">1.2 Information from Third-Party Services</h3>
-            <p className="mb-4">
-              When you sign in using Google OAuth, we receive:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Your Google account email address</li>
-              <li>Your Google profile name</li>
-              <li>Your Google profile picture (if available)</li>
-              <li>Unique identifier from Google</li>
-            </ul>
+        <section>
+          <h2>2. What we collect in every app</h2>
+          <ul>
+            <li>
+              <strong>Account details.</strong> When you sign in with Google we receive your name,
+              email address, profile picture and Google account identifier. We never receive your
+              Google password.
+            </li>
+            <li>
+              <strong>Credit records.</strong> Every credit added to or spent from your balance: the
+              amount, the reason, the time and a reference.
+            </li>
+            <li>
+              <strong>Technical data.</strong> Our hosting and database providers log IP addresses,
+              browser type and request times.
+            </li>
+            <li>
+              <strong>Messages.</strong> Anything you send us by email or LinkedIn. If you claim free
+              credits, this includes your LinkedIn profile and the account email you give us.
+            </li>
+          </ul>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">1.3 Automatically Collected Information</h3>
-            <p className="mb-4">
-              We may automatically collect certain technical information:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Browser type and version</li>
-              <li>Device information</li>
-              <li>IP address</li>
-              <li>Usage data and analytics</li>
-              <li>Cookies and similar tracking technologies</li>
-            </ul>
-          </section>
+        <section>
+          <h2>3. What each app handles</h2>
+          <ul>
+            <li>
+              <strong>34cats credits.</strong> Stripe collects and processes your payment. We receive
+              the checkout reference, amount, currency, payment status and the email used at
+              checkout. We never see or store your full card number.
+            </li>
+            <li>
+              <strong>Resumeow.</strong> The resumes and profile you create or import, which can
+              include your contact details, education, work history and skills; job descriptions and
+              notes you add; and your AI chats and edit history. When you use an AI feature, the
+              content it needs is sent to OpenRouter and the AI model provider it selects. This
+              includes imported PDFs and LinkedIn profile links. To make a PDF, your resume is sent
+              to LaTeX.Online.
+            </li>
+            <li>
+              <strong>Flashcats.</strong> Your decks, cards, study preferences and AI chats. When you
+              use the AI assistant, your message, the deck and any photos you attach are sent to
+              OpenRouter and the AI model provider it selects. We do not store the photos. A deck you
+              make public can be seen by anyone.
+            </li>
+            <li>
+              <strong>Tuxedo.</strong> Your boards and notes. They stay in your browser unless you
+              sign in, in which case they are saved to your account.
+            </li>
+            <li>
+              <strong>Stray.</strong> Your trips, places, itineraries and the booking details you
+              enter, plus access tokens you create for your own AI agents, which can read or change
+              your trips. Your browser contacts Photon and Nominatim (OpenStreetMap) for place
+              searches, OpenFreeMap for maps and Wikimedia Commons for place photos. They receive
+              your IP address and the search, map area or place location involved. If you paste a
+              Google Maps link we may ask Google to resolve it, and opening a place or directions in
+              Google Maps sends the location to Google.
+            </li>
+            <li>
+              <strong>pawdf.</strong> There is no account. Your PDFs are processed in your browser
+              and are not uploaded to us.
+            </li>
+          </ul>
+          <p>
+            Please do not put sensitive information, such as identity card numbers, passwords or
+            health details, in resumes, notes, trips or AI chats.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">2. How We Use Your Information</h2>
-            <p className="mb-4">We use the collected information for the following purposes:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Service Delivery:</strong> To provide, maintain, and improve our applications</li>
-              <li><strong>Resume Generation:</strong> To compile and format your resume in LaTeX and PDF formats</li>
-              <li><strong>Authentication:</strong> To verify your identity and manage your account</li>
-              <li><strong>Data Storage:</strong> To save your resume data for future access and editing</li>
-              <li><strong>Communication:</strong> To respond to your inquiries and provide customer support</li>
-              <li><strong>Service Improvement:</strong> To analyze usage patterns and enhance user experience</li>
-              <li><strong>Security:</strong> To protect against unauthorized access and maintain service integrity</li>
-            </ul>
-          </section>
+        <section>
+          <h2>4. Cookies and browser storage</h2>
+          <p>
+            We use cookies only to keep you signed in and return you to the right page. We also use
+            your browser&apos;s storage for things like your theme, drafts and unsaved work. We do not
+            use advertising or analytics cookies. Stripe sets its own cookies on its checkout page for
+            security and fraud prevention.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">3. Data Storage and Security</h2>
-            <p className="mb-4">
-              <strong>Storage:</strong> Your data is stored securely using Supabase (PostgreSQL database) 
-              with industry-standard encryption and security measures.
-            </p>
-            <p className="mb-4">
-              <strong>Security Measures:</strong> We implement appropriate technical and organizational 
-              measures to protect your personal information against unauthorized access, alteration, 
-              disclosure, or destruction. However, no method of transmission over the Internet or 
-              electronic storage is 100% secure.
-            </p>
-            <p className="mb-4">
-              <strong>Data Retention:</strong> We retain your personal information only for as long as 
-              necessary to fulfill the purposes outlined in this Privacy Policy, or as required by law. 
-              You can delete your account and associated data at any time.
-            </p>
-          </section>
+        <section>
+          <h2>5. Why we use your data</h2>
+          <ul>
+            <li>To run the apps and your account, and save your work.</li>
+            <li>To provide the AI features you ask for.</li>
+            <li>
+              To take payments, deliver credits and keep the purchase records we need for accounting
+              and tax.
+            </li>
+            <li>
+              To prevent, detect and investigate fraud, payment disputes, abuse of free credits,
+              automated misuse and security incidents. This can include reviewing account activity
+              and credit usage, linking accounts that appear to be controlled by the same person, and
+              keeping records about accounts we have restricted.
+            </li>
+            <li>
+              To answer support requests and enforce the <a href="/terms-of-service">Terms of Service</a>.
+            </li>
+            <li>To comply with the law.</li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">4. Data Sharing and Disclosure</h2>
-            <p className="mb-4">
-              We do not sell, trade, or rent your personal information to third parties. We may share 
-              your information only in the following circumstances:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Service Providers:</strong> With trusted third-party services (Supabase for database hosting, LaTeX.Online for PDF compilation) that assist in operating our Service</li>
-              <li><strong>Legal Requirements:</strong> When required by law, court order, or governmental authority</li>
-              <li><strong>Protection of Rights:</strong> To protect our rights, privacy, safety, or property, and that of our users</li>
-              <li><strong>With Your Consent:</strong> When you explicitly authorize us to share your information</li>
-            </ul>
-          </section>
+        <section>
+          <h2>6. Who we share it with</h2>
+          <p>We do not sell your personal data. We share it only with:</p>
+          <ul>
+            <li>
+              <strong>Service providers</strong> that run the apps for us: Google (sign-in), Supabase
+              (database and authentication), Vercel and Cloudflare (hosting and delivery), Stripe
+              (payments), OpenRouter and the AI model providers it uses (AI features), and
+              LaTeX.Online (PDF creation in Resumeow). Each handles data under its own terms.
+            </li>
+            <li>
+              <strong>Stripe, card networks and banks</strong>, when a payment is disputed or looks
+              fraudulent. This includes evidence of the purchase and of how the credits were used.
+            </li>
+            <li>
+              <strong>Authorities or other parties</strong>, when the law requires it or when it is
+              needed to investigate fraud or protect our rights or other users.
+            </li>
+          </ul>
+          <p>
+            These providers may store and process data in countries other than the one you live in.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">5. Third-Party Services</h2>
-            <p className="mb-4">Our Service integrates with the following third-party services:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Google OAuth:</strong> For authentication (governed by Google&apos;s Privacy Policy)</li>
-              <li><strong>Supabase:</strong> For data storage and authentication (governed by Supabase&apos;s Privacy Policy)</li>
-              <li><strong>LaTeX.Online:</strong> For PDF compilation (governed by LaTeX.Online&apos;s terms)</li>
-              <li><strong>Cloudflare Pages:</strong> For hosting and content delivery</li>
-            </ul>
-            <p className="mb-4">
-              These third-party services have their own privacy policies. We encourage you to review 
-              their policies before using our Service.
-            </p>
-          </section>
+        <section>
+          <h2>7. How long we keep it</h2>
+          <ul>
+            <li>
+              Account details and the content you save: until you delete the content or ask us to
+              delete your account.
+            </li>
+            <li>
+              Credit and payment records: for as long as we need them for accounting, tax, disputes
+              and fraud prevention, normally up to five years after the transaction, even if the
+              account is deleted.
+            </li>
+            <li>Technical logs: for a short period set by our providers.</li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">6. Your Rights and Choices</h2>
-            <p className="mb-4">You have the following rights regarding your personal information:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Access:</strong> Request access to the personal information we hold about you</li>
-              <li><strong>Correction:</strong> Request correction of inaccurate or incomplete information</li>
-              <li><strong>Deletion:</strong> Request deletion of your account and associated data</li>
-              <li><strong>Data Portability:</strong> Request a copy of your data in a portable format</li>
-              <li><strong>Withdrawal of Consent:</strong> Withdraw consent for data processing at any time</li>
-              <li><strong>Opt-Out:</strong> Opt-out of certain data collection and processing activities</li>
-            </ul>
-            <p className="mb-4">
-              To exercise these rights, please contact us at{" "}
-              <a href="mailto:34cats.dev@gmail.com" className="text-signal underline underline-offset-4">
-                34cats.dev@gmail.com
-              </a>
-            </p>
-          </section>
+        <section>
+          <h2>8. Your choices</h2>
+          <p>
+            You can ask for a copy of your data, ask us to correct it, withdraw your consent, or ask
+            us to delete your account by emailing <Email /> from your account email. Because the
+            account is shared, deleting it removes your data from every 34cats app and permanently
+            removes any remaining credits. We may keep the records described above where the law
+            allows or requires it. You may also have the right to complain to the data protection
+            authority where you live.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">7. Cookies and Tracking Technologies</h2>
-            <p className="mb-4">
-              We use cookies and similar tracking technologies to enhance your experience. These include:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Essential Cookies:</strong> Required for authentication and core functionality</li>
-              <li><strong>Functional Cookies:</strong> To remember your preferences and settings</li>
-              <li><strong>Analytics Cookies:</strong> To understand how you interact with our Service</li>
-            </ul>
-            <p className="mb-4">
-              You can control cookie preferences through your browser settings, but disabling certain 
-              cookies may affect Service functionality.
-            </p>
-          </section>
+        <section>
+          <h2>9. Security</h2>
+          <p>
+            We limit who can access data, use reputable providers and never handle card details
+            ourselves. No online service can promise perfect security.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">8. Children&apos;s Privacy</h2>
-            <p className="mb-4">
-              Our Service is not intended for children under the age of 13. We do not knowingly collect 
-              personal information from children under 13. If you become aware that a child has provided 
-              us with personal information, please contact us, and we will take steps to delete such information.
-            </p>
-          </section>
+        <section>
+          <h2>10. Children</h2>
+          <p>
+            34cats accounts are not for anyone under 18, and we do not knowingly collect their data.
+            If you believe someone under 18 has an account, email us and we will delete it.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">9. International Data Transfers</h2>
-            <p className="mb-4">
-              Your information may be transferred to and maintained on servers located outside of your 
-              state, province, country, or other governmental jurisdiction where data protection laws 
-              may differ. By using our Service, you consent to such transfers.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">10. Changes to This Privacy Policy</h2>
-            <p className="mb-4">
-              We may update this Privacy Policy from time to time. We will notify you of any changes 
-              by posting the new Privacy Policy on this page and updating the &quot;Last Updated&quot; date. 
-              You are advised to review this Privacy Policy periodically for any changes.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">11. Contact Us</h2>
-            <p className="mb-4">
-              If you have any questions, concerns, or requests regarding this Privacy Policy or our 
-              data practices, please contact us:
-            </p>
-            <div className="border-l border-rail pl-6">
-              <p className="mb-2">
-                <strong className="font-medium text-copy">Email:</strong>{" "}
-                <a href="mailto:34cats.dev@gmail.com" className="text-signal underline underline-offset-4">
-                  34cats.dev@gmail.com
-                </a>
-              </p>
-              <p className="mb-2">
-                <strong className="font-medium text-copy">Website:</strong>{" "}
-                <a href="https://34cats.com" target="_blank" rel="noopener noreferrer" className="text-signal underline underline-offset-4">
-                  https://34cats.com
-                </a>
-              </p>
-            </div>
-          </section>
-
-          <section className="mt-16 border-t border-rail pt-8">
-            <p className="text-sm text-copy-muted">
-              By using our Service, you acknowledge that you have read and understood this Privacy 
-              Policy and agree to its terms.
-            </p>
-          </section>
-        </div>
+        <section>
+          <h2>11. Changes</h2>
+          <p>We may update this policy. The date at the top shows the latest version.</p>
+        </section>
+      </div>
     </LegalDocument>
   );
 }

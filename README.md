@@ -68,6 +68,9 @@ Every text colour on `ink` clears WCAG AA (4.5:1). Solid buttons use
 1. Add an entry to `config/apps.ts`. Absolute `href` for its own subdomain, a
    path if it's hosted here.
 2. If it's hosted here, add the route under `app/`.
+3. The privacy policy and terms here cover every 34cats app. Add the app to both
+   (what it collects, who receives it) before it launches, and link to them from
+   the app's footer and sign-in screen.
 
 ## Deployment
 

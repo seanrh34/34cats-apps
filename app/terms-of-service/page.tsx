@@ -3,309 +3,244 @@ import { LegalDocument } from "@/components/shared/legal-document";
 
 export const metadata: Metadata = {
   title: "Terms of Service | 34cats",
-  description: "Terms of Service for 34cats applications",
+  description: "The terms that apply to every 34cats app, your account and your credits.",
 };
 
+const REFUNDS_URL = "https://credits.34cats.com/refunds";
+
+const RefundPolicy = () => <a href={REFUNDS_URL}>Refund Policy</a>;
+
+// The one set of terms for every 34cats app; each app links here.
 export default function TermsOfServicePage() {
   return (
     <LegalDocument title="Terms of Service">
-        <div className="space-y-12 leading-relaxed text-copy-muted">
-          <section>
-            <p className="mb-6 text-sm text-copy-muted">
-              <strong>Last Updated:</strong> January 3, 2026
-            </p>
-            <p className="mb-4">
-              Welcome to 34cats. These Terms of Service (&quot;Terms&quot;) govern your access to and use of 
-              our applications and services available at 34cats-apps.pages.dev (the &quot;Service&quot;). 
-              By accessing or using the Service, you agree to be bound by these Terms.
-            </p>
-            <p className="mb-4">
-              If you do not agree to these Terms, please do not use the Service.
-            </p>
-          </section>
+      <div>
+        <section>
+          <p>
+            <strong>Last updated:</strong> 24 December 2026
+          </p>
+          <p>
+            These terms apply to every 34cats app, including apps.34cats.com, 34cats credits,
+            Resumeow, Flashcats, Tuxedo, Stray and pawdf, and to the credits you buy or earn and spend
+            in them. 34cats is a small independent project operated by Sean Hardjanto, an individual
+            based in Singapore (&quot;we&quot;, &quot;us&quot;).
+          </p>
+          <p>
+            By signing in, buying or using credits, or using an app, you agree to these terms, the{" "}
+            <RefundPolicy /> and the <a href="/privacy-policy">Privacy Policy</a>. If you do not
+            agree, do not use the apps.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">1. Acceptance of Terms</h2>
-            <p className="mb-4">
-              By creating an account, accessing, or using our Service, you confirm that:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>You are at least 13 years of age</li>
-              <li>You have the legal capacity to enter into these Terms</li>
-              <li>You will comply with all applicable laws and regulations</li>
-              <li>All information you provide is accurate and truthful</li>
-            </ul>
-          </section>
+        <section>
+          <h2>1. Your account</h2>
+          <ul>
+            <li>
+              You must be at least 18 years old, or the age of legal majority where you live if that
+              is higher.
+            </li>
+            <li>
+              You sign in with a Google account. The same account and credit balance are shared by
+              the 34cats apps that have a sign-in. You are responsible for everything done through
+              your account, including by AI agents or access tokens you set up, and for keeping it
+              secure.
+            </li>
+            <li>
+              One person, one account. Do not create or use multiple accounts to obtain extra free
+              credits or to get around a restriction.
+            </li>
+            <li>You can ask us to delete your account by email at any time.</li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">2. Description of Service</h2>
-            <p className="mb-4">
-              34cats provides web-based applications, including but not limited to:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li><strong>Resumeow:</strong> A resume builder that allows users to create, edit, and download professional resumes in PDF format</li>
-              <li><strong>PawPress CMS:</strong> A content management system for blogs and websites</li>
-              <li><strong>Future Applications:</strong> Additional tools and services that may be added over time</li>
-            </ul>
-            <p className="mb-4">
-              We reserve the right to modify, suspend, or discontinue any part of the Service at any 
-              time without prior notice.
-            </p>
-          </section>
+        <section>
+          <h2>2. Your content</h2>
+          <ul>
+            <li>
+              You keep all rights to what you create or upload, such as resumes, decks, boards and
+              trips. You allow us to store, process and display it, and to send it to the providers
+              named in the Privacy Policy, only as needed to run the apps for you.
+            </li>
+            <li>
+              If you make something public, such as a Flashcats deck, anyone can see and use it in the
+              app until you make it private or delete it.
+            </li>
+            <li>
+              You must have the right to use everything you add, and it must not be illegal or
+              infringe anyone else&apos;s rights. We may remove content that breaks these terms.
+            </li>
+            <li>Keep your own copy of anything important. We cannot promise to recover lost content.</li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">3. User Accounts</h2>
-            
-            <h3 className="mb-3 font-display text-xl text-copy">3.1 Account Creation</h3>
-            <p className="mb-4">
-              To access certain features of the Service, you must create an account using Google OAuth 
-              authentication. You are responsible for:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Maintaining the security of your account credentials</li>
-              <li>All activities that occur under your account</li>
-              <li>Notifying us immediately of any unauthorized access or security breach</li>
-            </ul>
+        <section>
+          <h2>3. AI features</h2>
+          <p>
+            AI-generated output can be wrong, incomplete or unsuitable. Check it before relying on it,
+            especially in a resume or job application.
+          </p>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">3.2 Account Termination</h3>
-            <p className="mb-4">
-              We reserve the right to suspend or terminate your account at our discretion if:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>You violate these Terms</li>
-              <li>You engage in fraudulent or illegal activities</li>
-              <li>You abuse or misuse the Service</li>
-              <li>Your account remains inactive for an extended period</li>
-            </ul>
-            <p className="mb-4">
-              You may delete your account at any time through the Service interface or by contacting us.
-            </p>
-          </section>
+        <section>
+          <h2>4. What credits are</h2>
+          <ul>
+            <li>
+              Credits are a prepaid, limited, personal and revocable permission to use paid features
+              in 34cats apps. They are a digital service, not a product you own.
+            </li>
+            <li>
+              Credits are not money, e-money, a stored-value facility, a deposit or a financial
+              instrument. They have no cash value, earn no interest and cannot be redeemed, exchanged
+              or withdrawn for cash, except where the Refund Policy or the law says otherwise.
+            </li>
+            <li>
+              Credits cannot be sold, gifted, traded or transferred to another person or account.
+            </li>
+            <li>
+              Each feature costs a number of credits. We may change what features cost, add or remove
+              features, and change pack sizes and prices at any time. Changes do not affect credits
+              already spent.
+            </li>
+            <li>Credits you spend are not restored if you are unhappy with a result.</li>
+            <li>
+              Our ledger is the record of your balance. If credits are added by mistake, by a bug, or
+              through a payment that is later reversed, we may remove them, even if that makes your
+              balance negative.
+            </li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">4. User Content and Data</h2>
-            
-            <h3 className="mb-3 font-display text-xl text-copy">4.1 Your Content</h3>
-            <p className="mb-4">
-              You retain all rights to the content you create using our Service, including resumes, 
-              personal information, and other data (&quot;User Content&quot;). By using the Service, you grant 
-              us a limited, non-exclusive license to:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Store and process your User Content to provide the Service</li>
-              <li>Generate PDF documents from your resume data</li>
-              <li>Display your User Content back to you within the Service</li>
-            </ul>
+        <section>
+          <h2>5. Buying credits and refunds</h2>
+          <ul>
+            <li>
+              Payments are processed by Stripe. We never see or store your full card details. You may
+              only pay with a payment method you are authorised to use.
+            </li>
+            <li>
+              The price is the one shown at checkout. Taxes or bank fees that apply to you are your
+              responsibility.
+            </li>
+            <li>
+              Credits are added to your account once Stripe confirms the payment. This is normally
+              within seconds but can take longer.
+            </li>
+            <li>
+              All purchases are final except as set out in the <RefundPolicy />, which is part of
+              these terms.
+            </li>
+          </ul>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">4.2 Content Responsibility</h3>
-            <p className="mb-4">You represent and warrant that:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>You own or have the necessary rights to all User Content you submit</li>
-              <li>Your User Content does not infringe on third-party intellectual property rights</li>
-              <li>Your User Content is accurate and not misleading</li>
-              <li>Your User Content does not contain illegal, harmful, or offensive material</li>
-            </ul>
+        <section>
+          <h2>6. Free and promotional credits</h2>
+          <p>
+            Free credits (for example welcome credits) are given entirely at our discretion. We decide
+            whether a claim qualifies, and that decision is final. Free credits have no monetary
+            value, are never refundable, and may be reduced, refused or removed at any time, including
+            if the activity they were given for is undone or was not genuine.
+          </p>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">4.3 Data Backup</h3>
-            <p className="mb-4">
-              While we implement reasonable data backup procedures, you are responsible for maintaining 
-              your own backup copies of important User Content. We are not liable for any loss of data.
-            </p>
-          </section>
+        <section>
+          <h2>7. What you must not do</h2>
+          <ul>
+            <li>
+              Pay with a stolen or unauthorised card, or file a payment dispute for a purchase you
+              made and received.
+            </li>
+            <li>
+              Use bots, scripts or other automation to obtain credits, or to use an app at a volume no
+              ordinary person would. Connecting your own AI agent through a feature we provide for
+              that, such as Stray&apos;s access tokens, is fine.
+            </li>
+            <li>Resell, share or transfer credits or account access.</li>
+            <li>Exploit a bug, pricing error or loophole. If you find one, tell us; do not use it.</li>
+            <li>
+              Probe, attack, overload or interfere with the apps, or try to bypass usage limits or
+              security controls.
+            </li>
+            <li>
+              Upload malware, harass others, impersonate anyone, break the law or infringe someone
+              else&apos;s rights.
+            </li>
+          </ul>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">5. Acceptable Use Policy</h2>
-            <p className="mb-4">You agree NOT to:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Use the Service for any illegal or unauthorized purpose</li>
-              <li>Attempt to gain unauthorized access to any part of the Service</li>
-              <li>Interfere with or disrupt the Service or servers</li>
-              <li>Upload viruses, malware, or other malicious code</li>
-              <li>Scrape, crawl, or harvest data from the Service without permission</li>
-              <li>Impersonate any person or entity or misrepresent your affiliation</li>
-              <li>Abuse, harass, threaten, or intimidate other users</li>
-              <li>Use automated systems to access the Service without our consent</li>
-              <li>Reverse engineer or attempt to extract source code from the Service</li>
-              <li>Remove or alter any copyright, trademark, or proprietary notices</li>
-            </ul>
-          </section>
+        <section>
+          <h2>8. What we may do</h2>
+          <p>
+            If we reasonably believe you have broken these terms, or that a payment is fraudulent or
+            disputed, we may, without notice: suspend or close your account, remove or freeze credits,
+            refuse or cancel purchases, limit your usage, and share relevant information with Stripe,
+            card networks and the authorities. Credits removed for a breach of these terms are not
+            refunded, to the extent the law allows.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">6. Intellectual Property Rights</h2>
-            
-            <h3 className="mb-3 font-display text-xl text-copy">6.1 Our Property</h3>
-            <p className="mb-4">
-              The Service, including its design, features, functionality, source code, graphics, logos, 
-              and all related intellectual property, is owned by 34cats and protected by copyright, 
-              trademark, and other intellectual property laws.
-            </p>
+        <section>
+          <h2>9. The service</h2>
+          <ul>
+            <li>
+              34cats is a small, experimental project. The apps are provided &quot;as is&quot; and
+              &quot;as available&quot;, without warranties of any kind, to the fullest extent the law
+              allows.
+            </li>
+            <li>
+              We may apply usage limits, and we may change, pause or shut down any app or the credits
+              system at any time. If we shut the credits system down permanently, the{" "}
+              <RefundPolicy /> explains what happens to unused purchased credits.
+            </li>
+            <li>
+              The apps rely on third-party services, listed in the Privacy Policy. We are not
+              responsible for their availability or content.
+            </li>
+            <li>
+              The 34cats name, logos, designs and software belong to 34cats, except for software we
+              release under its own licence.
+            </li>
+            <li>
+              We are not liable for indirect or consequential loss, lost profits, lost data or lost
+              opportunities. Our total liability to you for anything connected with the apps is limited
+              to the amount you paid us for credits in the six months before the event giving rise to
+              the claim.
+            </li>
+            <li>
+              Nothing in these terms excludes or limits liability or consumer rights that cannot
+              legally be excluded or limited.
+            </li>
+            <li>
+              You are responsible for losses we suffer because of your fraud or your deliberate breach
+              of these terms.
+            </li>
+          </ul>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">6.2 Limited License</h3>
-            <p className="mb-4">
-              We grant you a limited, non-exclusive, non-transferable, revocable license to access and 
-              use the Service for personal, non-commercial purposes, subject to these Terms.
-            </p>
+        <section>
+          <h2>10. Changes</h2>
+          <p>
+            We may update these terms. The date at the top shows the latest version. If you keep using
+            the apps after a change, you accept the updated terms.
+          </p>
+        </section>
 
-            <h3 className="mb-3 font-display text-xl text-copy">6.3 Trademarks</h3>
-            <p className="mb-4">
-              &quot;34cats&quot;, &quot;Resumeow&quot;, and related logos are trademarks of 34cats. You may not use 
-              these trademarks without our prior written permission.
-            </p>
-          </section>
+        <section>
+          <h2>11. Governing law</h2>
+          <p>
+            These terms are governed by the laws of Singapore, and the courts of Singapore have
+            jurisdiction over any dispute. This does not take away consumer protections you are
+            entitled to under the mandatory laws of the place where you live.
+          </p>
+        </section>
 
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">7. Third-Party Services</h2>
-            <p className="mb-4">
-              Our Service integrates with third-party services including Google OAuth, Supabase, 
-              LaTeX.Online, and Cloudflare Pages. Your use of these services is subject to their 
-              respective terms and privacy policies. We are not responsible for:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>The availability or performance of third-party services</li>
-              <li>The content or practices of third-party services</li>
-              <li>Any losses resulting from your use of third-party services</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">8. Disclaimers and Limitations of Liability</h2>
-            
-            <h3 className="mb-3 font-display text-xl text-copy">8.1 Service &quot;AS IS&quot;</h3>
-            <p className="mb-4">
-              THE SERVICE IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; WITHOUT WARRANTIES OF ANY KIND, 
-              WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, 
-              FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
-            </p>
-
-            <h3 className="mb-3 font-display text-xl text-copy">8.2 No Guarantee</h3>
-            <p className="mb-4">We do not guarantee that:</p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>The Service will be uninterrupted, secure, or error-free</li>
-              <li>The results obtained from using the Service will be accurate or reliable</li>
-              <li>Any errors or defects will be corrected</li>
-              <li>The Service will meet your specific requirements</li>
-            </ul>
-
-            <h3 className="mb-3 font-display text-xl text-copy">8.3 Limitation of Liability</h3>
-            <p className="mb-4">
-              TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL 34CATS BE LIABLE FOR ANY 
-              INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT 
-              LIMITED TO LOSS OF PROFITS, DATA, USE, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR 
-              RELATED TO YOUR USE OF THE SERVICE.
-            </p>
-            <p className="mb-4">
-              OUR TOTAL LIABILITY TO YOU FOR ANY CLAIMS ARISING FROM OR RELATED TO THESE TERMS OR 
-              THE SERVICE SHALL NOT EXCEED $100 USD OR THE AMOUNT YOU PAID US IN THE PAST 12 MONTHS, 
-              WHICHEVER IS GREATER.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">9. Indemnification</h2>
-            <p className="mb-4">
-              You agree to indemnify, defend, and hold harmless 34cats, its affiliates, and their 
-              respective officers, directors, employees, and agents from any claims, liabilities, 
-              damages, losses, costs, or expenses (including reasonable attorneys&apos; fees) arising out of:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Your use or misuse of the Service</li>
-              <li>Your violation of these Terms</li>
-              <li>Your violation of any rights of another party</li>
-              <li>Your User Content</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">10. Privacy</h2>
-            <p className="mb-4">
-              Your privacy is important to us. Please review our{" "}
-              <a href="/privacy-policy" className="text-signal underline underline-offset-4">
-                Privacy Policy
-              </a>{" "}
-              to understand how we collect, use, and protect your personal information.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">11. Modifications to Terms</h2>
-            <p className="mb-4">
-              We reserve the right to modify these Terms at any time. We will notify users of material 
-              changes by posting the updated Terms on this page and updating the &quot;Last Updated&quot; date. 
-              Your continued use of the Service after such modifications constitutes your acceptance of 
-              the updated Terms.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">12. Termination</h2>
-            <p className="mb-4">
-              Either party may terminate this agreement at any time. Upon termination:
-            </p>
-            <ul className="list-disc list-inside ml-4 mb-4 space-y-2">
-              <li>Your right to use the Service immediately ceases</li>
-              <li>We may delete your account and User Content</li>
-              <li>You remain responsible for any obligations incurred before termination</li>
-              <li>Provisions that by their nature should survive termination will continue to apply</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">13. Governing Law and Dispute Resolution</h2>
-            <p className="mb-4">
-              These Terms shall be governed by and construed in accordance with the laws of the 
-              jurisdiction where 34cats operates, without regard to its conflict of law provisions.
-            </p>
-            <p className="mb-4">
-              Any disputes arising from these Terms or the Service shall first be attempted to be 
-              resolved through good-faith negotiation. If negotiation fails, disputes shall be resolved 
-              through binding arbitration or in the courts of competent jurisdiction.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">14. Severability</h2>
-            <p className="mb-4">
-              If any provision of these Terms is found to be invalid or unenforceable, the remaining 
-              provisions shall continue to be valid and enforceable to the fullest extent permitted by law.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">15. Entire Agreement</h2>
-            <p className="mb-4">
-              These Terms, together with our Privacy Policy, constitute the entire agreement between 
-              you and 34cats regarding the Service and supersede all prior agreements and understandings.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="mb-4 font-display text-2xl text-copy">16. Contact Information</h2>
-            <p className="mb-4">
-              If you have any questions, concerns, or feedback regarding these Terms, please contact us:
-            </p>
-            <div className="border-l border-rail pl-6">
-              <p className="mb-2">
-                <strong className="font-medium text-copy">Email:</strong>{" "}
-                <a href="mailto:34cats.dev@gmail.com" className="text-signal underline underline-offset-4">
-                  34cats.dev@gmail.com
-                </a>
-              </p>
-              <p className="mb-2">
-                <strong className="font-medium text-copy">Website:</strong>{" "}
-                <a href="https://34cats.com" target="_blank" rel="noopener noreferrer" className="text-signal underline underline-offset-4">
-                  https://34cats.com
-                </a>
-              </p>
-            </div>
-          </section>
-
-          <section className="mt-16 border-t border-rail pt-8">
-            <p className="text-sm text-copy-muted">
-              By using our Service, you acknowledge that you have read, understood, and agree to be 
-              bound by these Terms of Service.
-            </p>
-          </section>
-        </div>
+        <section>
+          <h2>12. Contact</h2>
+          <p>
+            Questions about these terms:{" "}
+            <a href="mailto:34cats.dev@gmail.com">34cats.dev@gmail.com</a>
+          </p>
+        </section>
+      </div>
     </LegalDocument>
   );
 }
