@@ -328,6 +328,7 @@ body::before {
 
 .legal-document ul {
   padding-left: 1.25rem;
+  list-style-type: disc;
   list-style-position: outside;
 }
 
