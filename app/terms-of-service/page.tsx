@@ -17,7 +17,7 @@ export default function TermsOfServicePage() {
       <div>
         <section>
           <p>
-            <strong>Last updated:</strong> 24 December 2026
+            <strong>Last updated:</strong> 1 January 2027
           </p>
           <p>
             These terms apply to every 34cats app, including apps.34cats.com, 34cats credits,
@@ -114,12 +114,15 @@ export default function TermsOfServicePage() {
           <h2>5. Buying credits and refunds</h2>
           <ul>
             <li>
-              Payments are processed by Stripe. We never see or store your full card details. You may
-              only pay with a payment method you are authorised to use.
+              Credit packs are sold through Stripe&apos;s Link service, which is the merchant of record
+              for your purchase and appears on your receipt and card statement. Stripe&apos;s payment
+              terms, shown at checkout, also apply to the payment. We provide the credits and the
+              apps. We never see or store your full card details. You may only pay with a payment
+              method you are authorised to use.
             </li>
             <li>
-              The price is the one shown at checkout. Taxes or bank fees that apply to you are your
-              responsibility.
+              The price is the one shown at checkout, where Stripe may add sales tax, VAT or GST.
+              Bank fees that apply to you are your responsibility.
             </li>
             <li>
               Credits are added to your account once Stripe confirms the payment. This is normally
@@ -127,7 +130,8 @@ export default function TermsOfServicePage() {
             </li>
             <li>
               All purchases are final except as set out in the <RefundPolicy />, which is part of
-              these terms.
+              these terms, or where Stripe or Link refunds you under its own rules. A full refund
+              removes the credits from that purchase, which can leave your balance negative.
             </li>
           </ul>
         </section>
