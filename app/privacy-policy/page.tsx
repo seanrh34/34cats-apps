@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
       <div>
         <section>
           <p>
-            <strong>Last updated:</strong> 24 December 2026
+            <strong>Last updated:</strong> 1 January 2027
           </p>
           <p>
             This policy covers every 34cats app: apps.34cats.com, 34cats credits, Resumeow,
@@ -66,7 +66,8 @@ export default function PrivacyPolicyPage() {
           <h2>3. What each app handles</h2>
           <ul>
             <li>
-              <strong>34cats credits.</strong> Stripe collects and processes your payment. We receive
+              <strong>34cats credits.</strong> Stripe sells credit packs through its Link service, and
+              collects and processes your payment and billing details under its own privacy policy. We receive
               the checkout reference, amount, currency, payment status and the email used at
               checkout. We never see or store your full card number.
             </li>
